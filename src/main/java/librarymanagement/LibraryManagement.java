@@ -61,6 +61,13 @@ public class LibraryManagement {
                                         2. the projects""");
                     BorP=in.nextInt();
                     System.out.println("");
+                    if (BorP<1&&BorP>2) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+                        
+                        break;
+                    }
+                    
                     lib.printAllItems(BorP);
                     System.out.println("");
                     
@@ -97,6 +104,12 @@ public class LibraryManagement {
                             4. AI""");
                     sp=in.nextInt();
                     System.out.println("");
+                    if (sp<1&&sp>4) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+                        
+                        break;
+                    }
                     
                     if (BorP==1) {
                         System.out.println("Enter the author name: ");
@@ -122,6 +135,13 @@ public class LibraryManagement {
                         System.out.println("Enter the academic year: ");
                         int academicYear = in.nextInt();
                         System.out.println("");
+                        
+                        if (academicYear<1&&academicYear>5) {
+                            System.out.println("Sorry, The input is invalid.");
+                            System.out.println("");
+
+                            break;
+                        }
                         
                         System.out.println("Enter the number of the team: ");
                         int numOfMembers = in.nextInt();
@@ -164,6 +184,12 @@ public class LibraryManagement {
                     bOrp();
                     BorP=in.nextInt();
                     System.out.println("");
+                    if (BorP<1&&BorP>2) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+                        
+                        break;
+                    }
                     
                     System.out.println("Enter the ID: ");
                     lib.removeItem(in.nextInt(),BorP);
@@ -216,6 +242,12 @@ public class LibraryManagement {
                                                2. for a project""");
                             BorP = in.nextInt();
                             System.out.println("");
+                            if (BorP<1&&BorP>2) {
+                                System.out.println("Sorry, The input is invalid.");
+                                System.out.println("");
+
+                                break;
+                            }
                             
                             System.out.println("Enter the address: ");
                             in.nextLine();
@@ -241,6 +273,13 @@ public class LibraryManagement {
                             BorP = in.nextInt();
                             System.out.println("");
                             
+                            if (BorP<1&&BorP>2) {
+                                System.out.println("Sorry, The input is invalid.");
+                                System.out.println("");
+
+                                break;
+                            }
+                            
                             System.out.println("""
                                                 
                                                 Enter the specific specialization's number: 
@@ -251,6 +290,13 @@ public class LibraryManagement {
                                                 """);
                             sp=in.nextInt();
                             System.out.println("");
+                            
+                            if (sp<1&&sp>4) {
+                                System.out.println("Sorry, The input is invalid.");
+                                System.out.println("");
+
+                                break;
+                            }
                             
                             if (lib.searchBySpecialization(specializations[sp-1],BorP).isEmpty()) {
                                 System.out.println("There is no item in this specialization.");
@@ -325,6 +371,12 @@ public class LibraryManagement {
                             
                             break;
                         }
+                        default:  {
+                            System.out.println("Sorry, The input is invalid.");
+                            System.out.println("");
+                            
+                            break;
+                        }
                     }
                     break;
                 }
@@ -391,7 +443,7 @@ public class LibraryManagement {
                                         2. to set the date as now""");
                     choice= in.nextInt();
                     System.out.println("");
-                    
+                                        
                     switch (choice) {
                         case 1: {
                             try{
@@ -496,6 +548,13 @@ public class LibraryManagement {
                     num = in.nextInt();
                     System.out.println("");
                     
+                    if (num<1&&num>5) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+
+                        break;
+                    }
+                    
                     if (lib.searchProjectsByYear(num).isEmpty()) {
                         System.out.println("There is no project for this year.");
                         System.out.println("");
@@ -522,8 +581,23 @@ public class LibraryManagement {
                     sp = in.nextInt();
                     System.out.println("");
                     
+                    if (sp<1&&sp>5) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+
+                        break;
+                    }
+                    
                     bOrp();
                     BorP=in.nextInt();
+                    
+                    if (BorP<1&&BorP>2) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+
+                        break;
+                    }
+                    
                     System.out.println("");
                     lib.printAllMembersByItemSpecialization(specializations[sp-1],BorP);
                     
@@ -534,6 +608,14 @@ public class LibraryManagement {
                     bOrp();
                     BorP=in.nextInt();
                     System.out.println("");
+                    
+                    if (BorP<1&&BorP>2) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+
+                        break;
+                    }
+                    
                     lib.printLateMembers(BorP);
                     
                     break;
@@ -542,6 +624,14 @@ public class LibraryManagement {
                 case 15: {
                     bOrp();
                     BorP=in.nextInt();
+                    
+                    if (BorP<1&&BorP>2) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+
+                        break;
+                    }
+                    
                     System.out.println("");
                     lib.printAvailableItems(BorP);
                     
@@ -552,6 +642,14 @@ public class LibraryManagement {
                     bOrp();
                     BorP=in.nextInt();
                     System.out.println("");
+                    
+                    if (BorP<1&&BorP>2) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+
+                        break;
+                    }
+                    
                     lib.printNotAvailableItems(BorP);
                     
                     break;
@@ -560,6 +658,14 @@ public class LibraryManagement {
                 case 17: {
                     bOrp();
                     BorP = in.nextInt();
+                    
+                    if (BorP<1&&BorP>2) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+
+                        break;
+                    }
+                    
                     System.out.println("""
                                         Enter the specific specialization's number: 
                                         1. Basic
@@ -568,6 +674,13 @@ public class LibraryManagement {
                                         4. AI """);
                     sp = in.nextInt();
                     System.out.println("");
+                    
+                    if (sp<1&&sp>4) {
+                        System.out.println("Sorry, The input is invalid.");
+                        System.out.println("");
+
+                        break;
+                    }
                     
                     lib.printAllAvailableItemsSpecialization(specializations[sp-1],BorP);
                     
