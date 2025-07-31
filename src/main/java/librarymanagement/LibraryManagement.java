@@ -61,7 +61,7 @@ public class LibraryManagement {
                                         2. the projects""");
                     BorP=in.nextInt();
                     System.out.println("");
-                    if (BorP<1&&BorP>2) {
+                    if (BorP<1||BorP>2) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
                         
@@ -104,7 +104,7 @@ public class LibraryManagement {
                             4. AI""");
                     sp=in.nextInt();
                     System.out.println("");
-                    if (sp<1&&sp>4) {
+                    if (sp<1||sp>4) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
                         
@@ -136,7 +136,7 @@ public class LibraryManagement {
                         int academicYear = in.nextInt();
                         System.out.println("");
                         
-                        if (academicYear<1&&academicYear>5) {
+                        if (academicYear<1||academicYear>5) {
                             System.out.println("Sorry, The input is invalid.");
                             System.out.println("");
 
@@ -184,7 +184,7 @@ public class LibraryManagement {
                     bOrp();
                     BorP=in.nextInt();
                     System.out.println("");
-                    if (BorP<1&&BorP>2) {
+                    if (BorP<1||BorP>2) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
                         
@@ -242,7 +242,7 @@ public class LibraryManagement {
                                                2. for a project""");
                             BorP = in.nextInt();
                             System.out.println("");
-                            if (BorP<1&&BorP>2) {
+                            if (BorP<1||BorP>2) {
                                 System.out.println("Sorry, The input is invalid.");
                                 System.out.println("");
 
@@ -273,7 +273,7 @@ public class LibraryManagement {
                             BorP = in.nextInt();
                             System.out.println("");
                             
-                            if (BorP<1&&BorP>2) {
+                            if (BorP<1||BorP>2) {
                                 System.out.println("Sorry, The input is invalid.");
                                 System.out.println("");
 
@@ -291,7 +291,7 @@ public class LibraryManagement {
                             sp=in.nextInt();
                             System.out.println("");
                             
-                            if (sp<1&&sp>4) {
+                            if (sp<1||sp>4) {
                                 System.out.println("Sorry, The input is invalid.");
                                 System.out.println("");
 
@@ -548,7 +548,7 @@ public class LibraryManagement {
                     num = in.nextInt();
                     System.out.println("");
                     
-                    if (num<1&&num>5) {
+                    if (num<1||num>5) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
 
@@ -581,7 +581,7 @@ public class LibraryManagement {
                     sp = in.nextInt();
                     System.out.println("");
                     
-                    if (sp<1&&sp>5) {
+                    if (sp<1||sp>5) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
 
@@ -591,7 +591,7 @@ public class LibraryManagement {
                     bOrp();
                     BorP=in.nextInt();
                     
-                    if (BorP<1&&BorP>2) {
+                    if (BorP<1||BorP>2) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
 
@@ -609,7 +609,7 @@ public class LibraryManagement {
                     BorP=in.nextInt();
                     System.out.println("");
                     
-                    if (BorP<1&&BorP>2) {
+                    if (BorP<1||BorP>2) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
 
@@ -625,7 +625,7 @@ public class LibraryManagement {
                     bOrp();
                     BorP=in.nextInt();
                     
-                    if (BorP<1&&BorP>2) {
+                    if (BorP<1||BorP>2) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
 
@@ -643,7 +643,7 @@ public class LibraryManagement {
                     BorP=in.nextInt();
                     System.out.println("");
                     
-                    if (BorP<1&&BorP>2) {
+                    if (BorP<1||BorP>2) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
 
@@ -659,7 +659,7 @@ public class LibraryManagement {
                     bOrp();
                     BorP = in.nextInt();
                     
-                    if (BorP<1&&BorP>2) {
+                    if (BorP<1||BorP>2) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
 
@@ -675,7 +675,7 @@ public class LibraryManagement {
                     sp = in.nextInt();
                     System.out.println("");
                     
-                    if (sp<1&&sp>4) {
+                    if (sp<1||sp>4) {
                         System.out.println("Sorry, The input is invalid.");
                         System.out.println("");
 
